@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/la-plata/acts",
+ "path": "argentina/buenos-aires/la-plata/acts",
+ "acts": 225,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de La Plata (SIBOM)",
+ "name": "La Plata",
+ "code": "AR-B-LA-PLATA",
+ "language": "es",
+ "coverage": "225 acts, 225 dated versions from 2023-12-19 to 2026-09-30; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2023-12-19",
+ "record_to": "2026-10-31",
+ "checked_on": "2026-10-31",
+ "record_note": "Publisher: Boletín Oficial Municipal de La Plata (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
